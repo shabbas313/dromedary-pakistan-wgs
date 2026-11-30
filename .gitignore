@@ -53,3 +53,20 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Large data files (raw data are in ENA PRJEB102364)
+*.vcf
+*.vcf.gz
+*.tbi
+*.csi
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bed
+*.bim
+*.fam
+*.hom
+*.Q
+*.P
