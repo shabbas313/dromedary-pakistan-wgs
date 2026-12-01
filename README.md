@@ -9,7 +9,7 @@ This pilot study sequenced one individual from each of six traditional Pakistani
 ## Sampling
 
 <p align="center">
-  <img src="docs/Fig1_sampling_map.png" alt="Sampling localities of the six Pakistani dromedary types" width="750">
+  <img src="Fig1_sampling_map.png" alt="Sampling localities of the six Pakistani dromedary types" width="750">
 </p>
 
 <p align="center"><sub><b>Fig. 1.</b> Sampling localities of the six Pakistani dromedary types (one individual per type). Inset photos 2 and 4 © Dr. Abdul Raziq Kakar; inset photo 6 © Asim Faraz; reproduced with permission. Other photos: the authors.</sub></p>
@@ -26,7 +26,7 @@ This pilot study sequenced one individual from each of six traditional Pakistani
 ## Workflow
 
 <p align="center">
-  <img src="docs/workflow.png" alt="Analysis workflow" width="750">
+  <img src="workflow.png" alt="Analysis workflow" width="750">
 </p>
 
 ## Data
